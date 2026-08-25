@@ -1,0 +1,11 @@
+# Unity Lifetime
+### init
+- `Awake`: chạy ngay khi object được khởi tạo
+- `OnEnable`: chạy mỗi khi obj được active
+- `Start`: chạy trước frame update đầu tiên
+### live
+- `Update`: chạy 1 lần mỗi frame (phụ thuộc fps)
+- `FixedUpdate`: chạy theo chu kỳ cố định (trong setting)
+### end
+- `OnDisable`: khi obj bị disable
+- `OnDestroy`: frame cuối trước khi obj bị xoá
